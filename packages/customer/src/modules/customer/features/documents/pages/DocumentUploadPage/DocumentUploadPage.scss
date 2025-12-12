@@ -1,0 +1,109 @@
+.document-upload-page {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  .back-button {
+    margin-bottom: 24px;
+  }
+
+  .page-title {
+    margin-bottom: 32px;
+    font-weight: 600;
+  }
+
+  .upload-section {
+    margin-bottom: 32px;
+  }
+
+  .dropzone {
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    padding: 64px 32px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: #fafafa;
+
+    &:hover,
+    &.active {
+      border-color: #00cfa2;
+      background-color: #f0fdf9;
+    }
+  }
+
+  .uploaded-files-section {
+    margin-bottom: 32px;
+
+    .section-title {
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+
+    .file-card {
+      height: 100%;
+
+      .file-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+
+        .file-icon {
+          font-size: 32px;
+          color: #00cfa2;
+        }
+      }
+
+      .file-name {
+        font-weight: 500;
+        margin-bottom: 4px;
+      }
+
+      .file-preview {
+        margin-top: 12px;
+        border-radius: 4px;
+        overflow: hidden;
+        max-height: 150px;
+
+        img {
+          width: 100%;
+          height: auto;
+          object-fit: cover;
+        }
+      }
+
+      .category-select {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 14px;
+      }
+    }
+  }
+
+  .action-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: flex-end;
+  }
+
+  @media (max-width: 600px) {
+    padding: 16px;
+
+    .dropzone {
+      padding: 32px 16px;
+    }
+
+    .action-buttons {
+      flex-direction: column-reverse;
+
+      button {
+        width: 100%;
+      }
+    }
+  }
+}
+
+
