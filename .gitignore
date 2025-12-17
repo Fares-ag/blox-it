@@ -29,6 +29,7 @@ build
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
+.cursor/
 .idea
 .DS_Store
 *.suo
@@ -50,6 +51,12 @@ coverage
 *.temp
 *.backup
 *.bak
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Local notes / command output (not source)
+how -1 --oneline blox-production
 
 # Package manager locks (optional - uncomment if you want to ignore)
 # package-lock.json
